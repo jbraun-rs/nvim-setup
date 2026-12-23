@@ -1,0 +1,7 @@
+# jbraun-rs/nvim-setup
+lazy-lock.json
+.DS_Store
+dist/
+.env.local
+.direnv/
+.vscode/
